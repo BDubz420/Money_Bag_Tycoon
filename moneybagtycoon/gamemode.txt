@@ -1,0 +1,8 @@
+"base" "sandbox"
+"title" "Money Bag Tycoon"
+"maps" "^gm_"
+"menusystem" "1"
+"settings"
+{
+    "title" "Money Bag Tycoon"
+}

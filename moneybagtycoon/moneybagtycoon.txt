@@ -1,0 +1,10 @@
+"moneybagtycoon"
+{
+    "base"        "sandbox"
+    "title"       "Money Bag Tycoon"
+    "version"     "0.2"
+    "author"      "BDubz420"
+    "category"    "rp"
+    "menusystem"  "1"
+    "workshopid"  ""
+}

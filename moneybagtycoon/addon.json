@@ -1,0 +1,12 @@
+{
+    "title": "Money Bag Tycoon",
+    "type": "gamemode",
+    "tags": [
+        "fun",
+        "roleplay"
+    ],
+    "ignore": [
+        ".git/*",
+        "*.psd"
+    ]
+}
